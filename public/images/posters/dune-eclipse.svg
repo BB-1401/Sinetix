@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#451a03"/>
+      <stop offset="45%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#0c0e15"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="200" cy="210" r="88" fill="#fef3c7" opacity="0.9"/>
+  <circle cx="216" cy="210" r="82" fill="#11131a"/>
+  <path d="M0 405 Q120 355 240 395 T400 380 L400 600 L0 600 Z" fill="#0c0e15" opacity="0.92"/>
+  <text x="28" y="485" fill="#ffb95f" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="3">SCI-FI EPIC</text>
+  <text x="28" y="528" fill="#e2e2ec" font-family="sans-serif" font-size="34" font-weight="700">DUNE</text>
+  <text x="28" y="556" fill="#c3c6d7" font-family="sans-serif" font-size="16" font-weight="500" letter-spacing="3">SAND &amp; ECLIPSE</text>
+</svg>
